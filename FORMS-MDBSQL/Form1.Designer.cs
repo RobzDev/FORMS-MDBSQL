@@ -37,39 +37,44 @@
             // dtgData
             // 
             dtgData.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dtgData.Location = new Point(276, 194);
+            dtgData.Location = new Point(221, 155);
+            dtgData.Margin = new Padding(2, 2, 2, 2);
             dtgData.Name = "dtgData";
             dtgData.RowHeadersWidth = 62;
-            dtgData.Size = new Size(824, 550);
+            dtgData.Size = new Size(659, 440);
             dtgData.TabIndex = 0;
+            dtgData.CellValueChanged += dtgData_CellValueChanged;
             // 
             // cbDataBase
             // 
             cbDataBase.FormattingEnabled = true;
             cbDataBase.Items.AddRange(new object[] { "SQL SERVER", "MARIADB" });
-            cbDataBase.Location = new Point(918, 140);
+            cbDataBase.Location = new Point(734, 112);
+            cbDataBase.Margin = new Padding(2, 2, 2, 2);
             cbDataBase.Name = "cbDataBase";
-            cbDataBase.Size = new Size(182, 33);
+            cbDataBase.Size = new Size(146, 28);
             cbDataBase.TabIndex = 1;
             cbDataBase.SelectedIndexChanged += cbDataBase_SelectedIndexChanged;
             // 
             // cbTables
             // 
             cbTables.FormattingEnabled = true;
-            cbTables.Location = new Point(276, 140);
+            cbTables.Location = new Point(221, 112);
+            cbTables.Margin = new Padding(2, 2, 2, 2);
             cbTables.Name = "cbTables";
-            cbTables.Size = new Size(182, 33);
+            cbTables.Size = new Size(146, 28);
             cbTables.TabIndex = 2;
             cbTables.SelectedIndexChanged += cbTables_SelectedIndexChanged;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1443, 814);
+            ClientSize = new Size(1154, 651);
             Controls.Add(cbTables);
             Controls.Add(cbDataBase);
             Controls.Add(dtgData);
+            Margin = new Padding(2, 2, 2, 2);
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)dtgData).EndInit();
